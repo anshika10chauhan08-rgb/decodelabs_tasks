@@ -1,6 +1,6 @@
 # Project 3 - SQL Data Analysis
 
-## 📌 Project Overview
+## Project Overview
 
 This project is part of the DecodeLabs Data Analytics Training Program.
 
